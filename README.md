@@ -25,7 +25,7 @@ cd balerion-baht-test
 
 ### 3. Install Dependencies
 
-Download the required external packages (`shopspring/decimal` and the Thai Baht conversion library).
+Download the required external packages (`shopspring/decimal` and the Thai Baht conversion library - `anuchito/bahttext`).
 
 ```bash
 go mod tidy
