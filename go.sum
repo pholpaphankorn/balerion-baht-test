@@ -1,0 +1,4 @@
+github.com/anuchito/bahttext v1.0.2 h1:LWigL8BZG1mCII0XG6qYa9hBQ6fZSfaSb3AeWror48o=
+github.com/anuchito/bahttext v1.0.2/go.mod h1:l7o25pfAOcrSqehm8TCG2xk4W7nDuR9COmFHe8CYTBc=
+github.com/shopspring/decimal v1.4.0 h1:bxl37RwXBklmTi0C79JfXCEBD1cqqHt0bbgBAGFp81k=
+github.com/shopspring/decimal v1.4.0/go.mod h1:gawqmDU56v4yIKSwfBSFip1HdCCXN8/+DMd9qYNcwME=
